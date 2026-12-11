@@ -9,4 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
