@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/0001-two-sum) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -28,4 +29,8 @@
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/0142-linked-list-cycle-ii) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/AmitMaurya0809/LeetCode-DSA-Solved/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
